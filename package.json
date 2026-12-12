@@ -2,7 +2,7 @@
     "name": "dark-dev-theme",
     "displayName": "Dark-Dev Theme",
     "description": "A sleek, high-contrast dark theme for VS Code with vibrant syntax highlighting designed for developers who code for hours. Reduce eye strain while enjoying beautiful, clear code with pink, cyan, yellow, and purple accents.",
-    "version": "1.0.0",
+    "version": "1.6.0",
     "publisher": "KunalRathore",
     "author": {
         "name": "Kunal Rathore",
@@ -78,6 +78,11 @@
                 "label": "Dark-Dev Theme",
                 "uiTheme": "vs-dark",
                 "path": "./themes/kunal-dark-dev-theme.json"
+            },
+            {
+                "label": "Dark-Dev Theme Light",
+                "uiTheme": "vs",
+                "path": "./themes/kunal-dark-dev-theme-light.json"
             }
         ]
     },

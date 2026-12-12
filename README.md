@@ -12,18 +12,6 @@ A sleek, high-contrast dark theme for Visual Studio Code designed for developers
 
 ---
 
-## 📸 Screenshots
-
-![Theme Preview](./theme.png)
-
-*Kunal Dark Dev Theme - UI Overview*
-
-![Code Demo](./demo.png)
-
-*Vibrant syntax highlighting in action*
-
----
-
 ## ✨ Features
 
 ### 🎨 Carefully Crafted Color Palette
